@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Databases and backups (contain user data)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.db.bak*
+*.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs / editors / OS
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
